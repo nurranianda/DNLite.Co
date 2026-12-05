@@ -35,7 +35,7 @@ DNLite.co/
 ├─ keranjang.html      keranjang + form pesan
 ├─ 404.html · robots.txt · favicon.* · apple-touch-icon.png
 │
-├─ data/               ⭐ YANG SERING DIEDIT
+├─ data/               YANG SERING DIEDIT
 │   ├─ config.js       kontak, channel Shopee/Tokopedia, pengaturan tampilan
 │   ├─ produk.js       daftar produk (+ TEMPLATE)
 │   ├─ gambar.js       gambar non-produk (hero, tentang, panel, proses, feed IG)
@@ -106,9 +106,9 @@ Kartu di beranda, halaman detail, dan keranjang **semuanya otomatis** dibuat dar
 
 | Field                                    | Wajib? | Fungsi                                                        |
 | ---------------------------------------- | ------ | ------------------------------------------------------------- |
-| `id`                                     | ✅     | nama unik, huruf kecil, pakai strip. Dipakai di link detail   |
-| `kategori`                               | ✅     | kelompok / tab filter (lihat `KATEGORI` di atas file)         |
-| `nama`, `berat`                          | ✅     | nama produk, contoh `"250 gr"`                                |
+| `id`                                     | Ya     | nama unik, huruf kecil, pakai strip. Dipakai di link detail   |
+| `kategori`                               | Ya     | kelompok / tab filter (lihat `KATEGORI` di atas file)         |
+| `nama`, `berat`                          | Ya     | nama produk, contoh `"250 gr"`                                |
 | `gambar`                                 | –      | foto di kartu. Kosong = placeholder                           |
 | `deskripsi`                              | –      | paragraf di halaman detail                                    |
 | `komposisi`, `biji`, `giling`, `sangrai` | –      | baris tabel spesifikasi                                       |
