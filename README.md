@@ -33,16 +33,16 @@ DNLite.co/
 ├─ index.html          halaman depan
 ├─ produk.html         halaman detail produk (dibuka lewat produk.html?id=...)
 ├─ keranjang.html      keranjang + form pesan
-├─ 404.html · robots.txt · favicon.* · apple-touch-icon.png
+├─ 404.html · robots.txt · favicon.* · apple-touch-icon.webp
 │
-├─ data/               YANG SERING DIEDIT
+├─ data/               ⭐ YANG SERING DIEDIT
 │   ├─ config.js       kontak, channel Shopee/Tokopedia, pengaturan tampilan
 │   ├─ produk.js       daftar produk (+ TEMPLATE)
 │   ├─ gambar.js       gambar non-produk (hero, tentang, panel, proses, feed IG)
 │   └─ teks.js         semua tulisan, Indonesia & Inggris
 │
 ├─ images/             foto & logo
-│   ├─ hero.jpg · tentang.jpg · logo-light.png · logo-dark.png
+│   ├─ hero.webp · tentang.webp · logo-light.webp · logo-dark.webp
 │   ├─ produk/         foto produk (satu folder per produk)
 │   └─ proses/         foto bagian Our Process
 │
@@ -106,9 +106,9 @@ Kartu di beranda, halaman detail, dan keranjang **semuanya otomatis** dibuat dar
 
 | Field                                    | Wajib? | Fungsi                                                        |
 | ---------------------------------------- | ------ | ------------------------------------------------------------- |
-| `id`                                     | Ya     | nama unik, huruf kecil, pakai strip. Dipakai di link detail   |
-| `kategori`                               | Ya     | kelompok / tab filter (lihat `KATEGORI` di atas file)         |
-| `nama`, `berat`                          | Ya     | nama produk, contoh `"250 gr"`                                |
+| `id`                                     | ✅     | nama unik, huruf kecil, pakai strip. Dipakai di link detail   |
+| `kategori`                               | ✅     | kelompok / tab filter (lihat `KATEGORI` di atas file)         |
+| `nama`, `berat`                          | ✅     | nama produk, contoh `"250 gr"`                                |
 | `gambar`                                 | –      | foto di kartu. Kosong = placeholder                           |
 | `deskripsi`                              | –      | paragraf di halaman detail                                    |
 | `komposisi`, `biji`, `giling`, `sangrai` | –      | baris tabel spesifikasi                                       |
@@ -264,7 +264,7 @@ Upload **seluruh isi folder** (termasuk `images`, `css`, `js`, `data`). `index.h
 - [ ] Foto panel & feed (`panel1-3.jpg`, `feed4.jpg`, `feed6.jpg`) sudah ditaruh di `images/`
 - [ ] Foto + deskripsi produk lain sudah masuk
 - [ ] Caption 3 panel foto (`mood_*`) dan teks hero sudah final
-- [ ] Kalau sudah punya domain: di `<head>` ketiga `.html`, ubah `content="images/hero.jpg"` (og:image) jadi alamat lengkap, contoh `https://dnlite.co/images/hero.jpg`, biar preview link muncul di WhatsApp/IG
+- [ ] Kalau sudah punya domain: di `<head>` ketiga `.html`, ubah `content="images/hero.webp"` (og:image) jadi alamat lengkap, contoh `https://dnlite.co/images/hero.jpg`, biar preview link muncul di WhatsApp/IG
 
 ---
 
