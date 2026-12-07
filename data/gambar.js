@@ -49,7 +49,7 @@ const GAMBAR = {
   proses: {
     banner: "images/proses/lanskap.webp",
     langkah: [
-      "images/proses/1-dipilih-warm.webp",
+      "images/proses/1-dipilih-warm-sharp.webp",
       "images/proses/2-diolah.webp",
       "images/proses/3-disangrai.webp",
       "images/proses/4-dinikmati.webp",
