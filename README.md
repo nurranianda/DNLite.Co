@@ -35,7 +35,7 @@ DNLite.co/
 ├─ keranjang.html      keranjang + form pesan
 ├─ 404.html · robots.txt · favicon.* · apple-touch-icon.webp
 │
-├─ data/               ⭐ YANG SERING DIEDIT
+├─ data/               YANG SERING DIEDIT
 │   ├─ config.js       kontak, channel Shopee/Tokopedia, pengaturan tampilan
 │   ├─ produk.js       daftar produk (+ TEMPLATE)
 │   ├─ gambar.js       gambar non-produk (hero, tentang, panel, proses, feed IG)
