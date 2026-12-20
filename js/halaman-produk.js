@@ -7,7 +7,7 @@ const dots = (n, total = 5) =>
 
 function barisSpesifikasi(p) {
   const baris = [
-    [t("th_ing"), L(p.komposisi)],
+    [L(p.komposisiLabel) || t("th_ing"), L(p.komposisi)],
     [t("th_bean"), L(p.biji)],
     [t("th_grind"), L(p.giling)],
     [t("th_roast"), L(p.sangrai)],
@@ -25,8 +25,9 @@ Halaman = {
   main: () => {
     const p = produkDipilih();
     if (!p) return `<section class="detail-wrap"><p>${t("detail_notfound")}</p><a class="btn btn-dark" href="index.html#produk">${t("detail_back")}</a></section>`;
-    const adaDetail = p.deskripsi || p.komposisi || p.biji || p.flavor || p.acidity;
+    const adaDetail = p.deskripsi || p.komposisi || p.biji || p.flavor || p.acidity || p.rekomendasi;
     const flavor = p.flavor ? `<p class="small">${t("th_flavor")}</p><div class="chips">${L(p.flavor).map((f) => `<span>${f}</span>`).join("")}</div>` : "";
+    const rekomendasi = p.rekomendasi ? `<p class="small">${t("th_rec")}</p><div class="chips">${L(p.rekomendasi).map((f) => `<span>${f}</span>`).join("")}</div>` : "";
     let galeri = "";
     if (CONFIG.fotoDiDetail) {
       const foto = (p.galeri && p.galeri.length ? p.galeri : [p.gambar]).map((f) => F(f, "produk"));
@@ -47,6 +48,7 @@ Halaman = {
           <p class="lead">${L(p.deskripsi) || L(p.ringkas) || t("desc_soon")}</p>
           <table class="spec">${barisSpesifikasi(p)}</table>
           ${flavor}
+          ${rekomendasi}
           ${adaDetail ? "" : `<p class="lead">${t("detail_soon")}</p>`}
           <div class="buy">
             <button class="btn btn-gold-solid" data-add="${p.id}">${t("btn_add_long")}</button>

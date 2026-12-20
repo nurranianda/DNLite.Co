@@ -3,7 +3,7 @@
 //  Mau ganti gambar? Taruh file barunya di folder images/,
 //  terus ganti nama file di sini. Beres. (Gambar produk ada di produk.js)
 // ============================================================
-// ⏳ SAKLAR PLACEHOLDER (per bagian)
+//  SAKLAR PLACEHOLDER (per bagian)
 //  true  = bagian itu tampil placeholder dulu (nunggu foto terbaik dari Nurra)
 //  false = bagian itu pakai foto asli yang path-nya ada di bawah
 //  Foto final udah masuk? Tinggal ganti path-nya terus set false.

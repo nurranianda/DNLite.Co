@@ -9,7 +9,7 @@ function kartuProduk(p) {
   return `
     <article class="p-card">
       <a class="p-thumb" href="produk.html?id=${p.id}" aria-label="${p.nama}">
-        ${imgProduk(fotoProduk(p), p.nama)}
+        ${imgProduk(fotoProduk(p), p.nama).replace("<img ", p.posisiFoto ? `<img style="object-position:${p.posisiFoto}" ` : "<img ")}
       </a>
       <div class="p-meta">
         <div>

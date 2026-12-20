@@ -86,7 +86,8 @@ const PRODUK = [
     nama: "Classic Arabica Bold",
     berat: "250 gr",
     badge: "Bold",
-    gambar: "", // ← isi nanti, contoh: "images/produk/classic-bold.jpg"
+    gambar: "images/produk/classic-arabica-bold.webp",
+    posisiFoto: "50% 78%", // geser foto biar tas kelihatan (atas-bawah)
     ringkas: { id: "", en: "" }, // ← deskripsi dari kamu nanti
   },
   {
@@ -95,7 +96,8 @@ const PRODUK = [
     nama: "Classic Arabica Lite",
     berat: "250 gr",
     badge: "Lite",
-    gambar: "",
+    gambar: "images/produk/classic-arabica-lite.webp",
+    posisiFoto: "50% 78%", // geser foto biar tas kelihatan (atas-bawah)
     ringkas: { id: "", en: "" },
   },
 
@@ -106,8 +108,15 @@ const PRODUK = [
     nama: "70% Arabica 30% Robusta",
     berat: "1 kg",
     badge: "Blend",
-    gambar: "",
-    ringkas: { id: "", en: "" },
+    gambar: "images/produk/blend.webp",
+    deskripsi: { id: "Racikan lembut dan seimbang dari 70% Arabika dan 30% Robusta, dirancang untuk menonjolkan yang terbaik dari kedua jenis kopi. Disangrai medium untuk memunculkan nuansa cokelat susu dan karamel yang menyenangkan, dilengkapi sentuhan hazelnut yang halus. Dengan rasa manis yang nyaman, body yang seimbang, dan intensitas yang lembut, racikan ini sangat cocok untuk kopi susu yang halus dan beraroma.", en: "A smooth and balanced blend of 70% Arabica and 30% Robusta, crafted to bring out the best of both coffee varieties. Medium roasted to develop delightful milk chocolate and caramel notes, complemented by subtle hazelnut undertones. With its pleasant sweetness, balanced body, and gentle intensity, this blend is an excellent choice for smooth and aromatic milk-based coffee." },
+    komposisiLabel: { id: "Komposisi Blend", en: "Blend Composition" },
+    komposisi: { id: "70% Arabika / 30% Robusta", en: "70% Arabica / 30% Robusta" },
+    biji: { id: "Kopi Gayo single origin", en: "Single origin Gayo coffee" },
+    giling: { id: "Medium (Tersedia Whole Bean)", en: "Medium (Whole bean available)" },
+    sangrai: { id: "Medium", en: "Medium" },
+    flavor: { id: ["Cokelat", "Karamel", "Kacang panggang", "Gula merah"], en: ["Chocolate", "Caramel", "Roasted nuts", "Brown sugar"] },
+    rekomendasi: { id: ["Café Latte", "Cappuccino", "Kopi Susu"], en: ["Café Latte", "Cappuccino", "Coffee Milk"] },
   },
   {
     id: "blend-50-50",
@@ -115,8 +124,15 @@ const PRODUK = [
     nama: "50% Arabica 50% Robusta",
     berat: "1 kg",
     badge: "Blend",
-    gambar: "",
-    ringkas: { id: "", en: "" },
+    gambar: "images/produk/blend.webp",
+    deskripsi: { id: "Racikan tegas dan memuaskan dari 50% Arabika dan 50% Robusta, dikembangkan bagi pencinta karakter kopi yang lebih kuat. Disangrai medium untuk menonjolkan nuansa cokelat pekat yang kaya, manis karamel yang halus, dan sentuhan kacang panggang. Body yang penuh, intensitas yang terasa, dan aftertaste yang panjang menjadikannya teman ideal untuk kopi susu yang kaya rasa.", en: "A bold and satisfying blend of 50% Arabica and 50% Robusta, developed for those who enjoy a stronger coffee character. Medium roasted to highlight rich dark chocolate notes, smooth caramel sweetness, and roasted nut undertones. Its full body, pronounced intensity, and lingering finish make it an ideal companion for rich and flavorful milk-based coffee." },
+    komposisiLabel: { id: "Komposisi Blend", en: "Blend Composition" },
+    komposisi: { id: "50% Arabika / 50% Robusta", en: "50% Arabica / 50% Robusta" },
+    biji: { id: "Kopi Gayo single origin", en: "Single origin Gayo coffee" },
+    giling: { id: "Medium (Tersedia Whole Bean)", en: "Medium (Whole bean available)" },
+    sangrai: { id: "Medium", en: "Medium" },
+    flavor: { id: ["Cokelat pekat", "Karamel", "Kacang panggang", "Gula merah"], en: ["Dark chocolate", "Caramel", "Roasted nuts", "Brown sugar"] },
+    rekomendasi: { id: ["Cappuccino", "Kopi Susu", "Brown Sugar Latte"], en: ["Cappuccino", "Coffee Milk", "Brown Sugar Latte"] },
   },
   {
     id: "robusta-100",
@@ -124,8 +140,14 @@ const PRODUK = [
     nama: "Robusta 100%",
     berat: "1 kg",
     badge: "Robusta",
-    gambar: "",
-    ringkas: { id: "", en: "" },
+    gambar: "images/produk/blend.webp",
+    deskripsi: { id: "Rasakan karakter kuat kopi 100% Robusta. Disangrai medium untuk memunculkan nuansa kakao pekat, cita rasa kacang panggang, dan sentuhan earthy yang khas. Dengan body yang kuat, pahit yang tegas, dan intensitas kopi yang pekat, racikan ini sangat cocok untuk minuman berbasis susu yang membutuhkan kehadiran kopi yang kaya dan bertahan lama.", en: "Experience the intense character of 100% Robusta coffee. Medium roasted to develop bold dark cocoa notes, roasted nut flavors, and distinctive earthy undertones. With its powerful body, pronounced bitterness, and strong coffee intensity, this blend is specially suited for milk-based beverages that demand a rich and lasting coffee presence." },
+    komposisi: { id: "100% Robusta", en: "100% Robusta" },
+    biji: { id: "Kopi Gayo single origin", en: "Single origin Gayo coffee" },
+    giling: { id: "Medium (Tersedia Whole Bean)", en: "Medium (Whole bean available)" },
+    sangrai: { id: "Medium", en: "Medium" },
+    flavor: { id: ["Kakao pekat", "Kacang panggang", "Earthy", "Woody"], en: ["Dark cocoa", "Roasted nuts", "Earthy", "Woody"] },
+    rekomendasi: { id: ["Kopi Susu Pekat", "Kopi Brown Sugar", "Racikan Espresso Komersial"], en: ["Strong Milk Coffee", "Brown Sugar Coffee", "Commercial Espresso Blends"] },
   },
 
   // ---------- GREENBEANS / 1 kg ----------
@@ -168,6 +190,9 @@ const PRODUK = [
     giling:    { id: "...", en: "..." },     // (opsional)
     sangrai:   { id: "...", en: "..." },     // (opsional)
     flavor: { id: ["Karamel", "Floral"], en: ["Caramel", "Floral"] },   // (opsional)
+    rekomendasi: { id: ["Café Latte"], en: ["Café Latte"] },            // (opsional) "Cocok untuk"
+    komposisiLabel: { id: "Komposisi Blend", en: "Blend Composition" }, // (opsional) ganti nama baris "Komposisi"
+    posisiFoto: "50% 50%",                   // (opsional) geser crop foto di kartu
     acidity: 3,                              // (opsional) 1-5
   },
    ============================================================ */
